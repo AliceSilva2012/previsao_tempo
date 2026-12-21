@@ -83,7 +83,7 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
 
 ### Pré-requisitos
 
-- Uma chave de API gratuita da [Groq](https://groq.com) e da [OpenWeatherMap](https://openweathermap.org).
+- Uma chave de API gratuita da [Groq](https://groq.com) e da [OpenWeatherMap](https://openweathermap.org) (crie sua própria conta). 
 - Um navegador web moderno com suporte à Web Speech API (Google Chrome, Microsoft Edge, etc.).
 - [Git](https://git-scm.com) instalado na máquina.
 - Um editor de código como o [VS Code](https://visualstudio.com) (opcional).
