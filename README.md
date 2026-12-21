@@ -92,7 +92,7 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
 
 1. **Clone este repositório:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/AliceSilva2012/previsao_tempo.git
    ```
 
 2. **Acesse a pasta do projeto:**
