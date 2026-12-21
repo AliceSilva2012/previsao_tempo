@@ -1,15 +1,13 @@
 # Previsão do Tempo 🌤️🌧️
 
-<img width="1440" height="900" alt="image" src="https://github.com" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/963d8c4f-f3fb-4011-a373-e493a4f550a8" />
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Web Speech API](https://shields.io)
-![OpenWeatherMap](https://shields.io)
-![Groq](https://shields.io)
-[![License: MIT](https://shields.io)](https://opensource.org)
-[![Live Demo](https://shields.io)](https://github.io)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![OpenWeatherMap](https://img.shields.io/badge/OpenWeatherMap-E96E50?style=for-the-badge&logo=openweather&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F05A28?style=for-the-badge&logo=groq&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Acessar_Site-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white)](https://alicesilva2012.github.io/previsao_tempo/)
 
 > Uma aplicação web interativa de previsão do tempo desenvolvida com **JavaScript Vanilla**, integrando a **OpenWeatherMap API**, **Web Speech API** e **Groq API (IA)** para consulta climática por texto ou voz e recomendações inteligentes de vestimenta em tempo real.
 
@@ -73,9 +71,9 @@ Abaixo está o formato de como os dados processados pelas APIs são exibidos na 
 
 ---
 
-## 🌎 Teste meu projeto no seu navegador!
+## 🌎 Teste meu projeto no seu navegador! 
 
-- **🔗 Previsão do Tempo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://github.io)
+- **Previsão do Tempo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/previsao_tempo/)
 
 ---
 
