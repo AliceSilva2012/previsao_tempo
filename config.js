@@ -1,1 +1,0 @@
-window.GROQ_API_KEY = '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';
