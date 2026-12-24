@@ -1,12 +1,14 @@
 async function cliqueBotao() {
     let cidade = document.querySelector('.input-cidade').value;
     let caixa = document.querySelector('.caixa-media');
-    let chave = 'f7fc4ccec2e0cc8d47fa3f418178de34';
 
-    let endereco = `https://api.openweathermap.org/data/2.5/weather?q=${cidade}&appid=${chave}&units=metric&lang=pt_br`;
-
-    let respostaServidor = await fetch(endereco);
+    let respostaServidor = await fetch(`/api/clima?cidade=${encodeURIComponent(cidade)}`);
     let dadosJson = await respostaServidor.json();
+
+    if (!respostaServidor.ok) {
+        caixa.innerHTML = `<p class="cidade">Cidade não encontrada.</p>`;
+        return;
+    }
 
     caixa.innerHTML = `
         <h2 class="cidade">${dadosJson.name}</h2>
@@ -51,8 +53,6 @@ function detectaVoz() {
     };
 }
 
-const chaveIA = window.GROQ_API_KEY || '';
-
 async function pedirSugestaoRoupa() {
     let temperatura = document.querySelector('.temp').textContent;
     let umidade = document.querySelector('.umidade').textContent;
@@ -62,21 +62,12 @@ async function pedirSugestaoRoupa() {
     elementoResposta.textContent = 'Gerando sugestão...';
 
     try {
-        let resposta = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+        let resposta = await fetch('/api/sugestao', {
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json',
-                'Authorization': 'Bearer ' + chaveIA
+                'Content-Type': 'application/json'
             },
-            body: JSON.stringify({
-                model: 'openai/gpt-oss-120b',
-                messages: [
-                    {
-                        role: 'user',
-                        content: `Me dê uma sugestão de qual roupa usar hoje. Estou na cidade de: ${cidade}. A temperatura atual é: ${temperatura} e a umidade está em: ${umidade}. Me dê sugestões em duas frases curtas.`
-                    }
-                ]
-            })
+            body: JSON.stringify({ cidade, temperatura, umidade })
         });
 
         let dados = await resposta.json();

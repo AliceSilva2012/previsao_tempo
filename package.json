@@ -1,0 +1,17 @@
+{
+  "name": "previsao_tempo",
+  "version": "1.0.0",
+  "description": "<img width=\"1440\" height=\"900\" alt=\"image\" src=\"https://github.com/user-attachments/assets/963d8c4f-f3fb-4011-a373-e493a4f550a8\" />",
+  "main": "config.js",
+  "scripts": {
+  "start": "NODE_TLS_REJECT_UNAUTHORIZED=0 node server.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
