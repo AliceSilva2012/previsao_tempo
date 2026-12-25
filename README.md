@@ -127,7 +127,7 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
    ```
 
 > [!WARNING]
-> Se estiver no macOS/Windows e ocorrer erro de certificado SSL SELF_SIGNED_CERT_IN_CHAIN, rode: NODE_TLS_REJECT_UNAUTHORIZED=0 node server.js
+> Se estiver no macOS/Windows e ocorrer erro de certificado SSL SELF_SIGNED_CERT_IN_CHAIN, rode: `NODE_TLS_REJECT_UNAUTHORIZED=0 node server.js`
 
 6. **Acesse no navegador:**
    ```bash
