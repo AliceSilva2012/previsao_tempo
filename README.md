@@ -83,7 +83,7 @@ Ao clicar em **Sugestão de roupa**, o front-end envia os dados do clima para `P
 
 ## 🌎 Teste meu projeto no seu navegador!
 
-- **🔗 Previsão do Tempo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](SEU_LINK_DA_VERCEL_AQUI)
+- **🔗 Previsão do Tempo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://previsao-tempo-project.vercel.app)
 
 ---
 
