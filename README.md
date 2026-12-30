@@ -24,6 +24,15 @@ A aplicação permite pesquisar qualquer cidade digitando ou falando pelo microf
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 Previsão do Tempo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://previsao-tempo-project.vercel.app)
+
+> [!TIP]
+> Quer rodar na sua máquina? Veja o passo a passo na seção [Como Executar o Projeto Localmente](#-como-executar-o-projeto-localmente) abaixo.
+
+---
+
 ## ⚙️ Funcionalidades
 
 - **Consulta de Clima em Tempo Real:** Busca de temperatura (em ºC), umidade relativa do ar e ícone meteorológico de qualquer cidade através da **OpenWeatherMap API** (`GET /api/clima`).
@@ -78,12 +87,6 @@ Pesquise qualquer cidade digitando ou usando o botão de microfone (**Web Speech
 Ao clicar em **Sugestão de roupa**, o front-end envia os dados do clima para `POST /api/sugestao` e exibe uma recomendação curta gerada pela **Groq API**.
 
 <img width="1438" height="496" alt="image" src="https://github.com/user-attachments/assets/9ad9d180-013b-4f9f-8f07-43dac714281a" />
-
----
-
-## 🌎 Teste meu projeto no seu navegador!
-
-- **🔗 Previsão do Tempo:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://previsao-tempo-project.vercel.app)
 
 ---
 
